@@ -1,9 +1,14 @@
 # Dry Lab
 
+![platform](https://img.shields.io/badge/platform-Android_8+-3DDC84?style=flat-square&logo=android) ![language](https://img.shields.io/badge/language-Kotlin_·_JS-7F52FF?style=flat-square&logo=kotlin) ![license](https://img.shields.io/badge/license-MIT-green?style=flat-square)
+
+**[⬇ Download the latest APK](https://github.com/renaldibosco/dry-lab-/releases/latest)**
+
+
 **From DNA sequence to gel result, in your pocket, in English and Tamil.**
 An offline Android app for biotechnology students and small labs: open a DNA sequence and get its genes, start and stop codons, GC/AT content, PCR primers and the full temperature program; see the expected gel; then photograph your real gel and let the app measure the bands.
 
-Made by Paul Renaldi (Reno), B.Sc. Biotechnology, Arignar Anna College, Thiruvannamalai.
+Made by Paul Renaldi (Reno), B.Sc. Biotechnology, Arignar Anna College (Arts & Science), Krishnagiri.
 
 ## What it does
 
@@ -76,3 +81,8 @@ Open `app/src/main/assets/www/index.html` in a browser to try it on a computer.
 - Primer specificity search against whole genomes
 - Full cloning simulation (cut vector and insert, ligate, check reading frame with the vector's tag)
 - Shared class mode for teachers
+
+---
+
+**Author:** Paul Renaldi · B.Sc. Biotechnology, Arignar Anna College (Arts & Science), Krishnagiri · [GitHub](https://github.com/renaldibosco)  
+**License:** MIT, see [LICENSE](LICENSE).
